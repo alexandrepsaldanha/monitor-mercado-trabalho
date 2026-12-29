@@ -34,7 +34,7 @@ tema <- function() {
 
 descrever_sinal <- function(s) ifelse(s == "Z", "significativa", ifelse(s == "A", "não significativa", "sem classificação"))
 
-# Gráfico de bandas: o último trimestre contra três trimestres antes e um ano antes.
+# Gráfico de bandas: o último trimestre contra o trimestre anterior e um ano antes.
 bandas <- function(d, caminho, n = 18, titulo = "Taxa de desocupação e significância estatística") {
   d <- utils::tail(d[order(d$data), ], n)
   d$rotulo <- rotulo_trimestre(d$data)
@@ -51,7 +51,7 @@ bandas <- function(d, caminho, n = 18, titulo = "Taxa de desocupação e signifi
   sub <- sprintf(
     "%s: %s%%. Contra %s: %s p.p. (%s). Contra %s: %s p.p. (%s).",
     ult$rotulo, br(ult$valor),
-    if (nrow(ref_t3)) ref_t3$rotulo else "três trimestres antes", sub("-", "−", br(ult$var_trim)), descrever_sinal(ult$sinal_trim),
+    if (nrow(ref_t3)) ref_t3$rotulo else "trimestre anterior", sub("-", "−", br(ult$var_trim)), descrever_sinal(ult$sinal_trim),
     if (nrow(ref_a)) ref_a$rotulo else "um ano antes", sub("-", "−", br(ult$var_anual)), descrever_sinal(ult$sinal_anual)
   )
   destaque <- d[d$papel != "Série", ]
