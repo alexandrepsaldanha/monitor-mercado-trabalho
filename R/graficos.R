@@ -44,10 +44,10 @@ bandas <- function(d, caminho, n = 18, titulo = "Taxa de desocupação e signifi
   ref_a <- d[d$data == seq(ult$data, by = "-12 months", length.out = 2)[2], ]
   d$papel <- "Série"
   d$papel[d$x == ult$x] <- "Último trimestre"
-  if (nrow(ref_t3)) d$papel[d$data == ref_t3$data] <- "Três trimestres antes"
+  if (nrow(ref_t3)) d$papel[d$data == ref_t3$data] <- "Trimestre anterior"
   if (nrow(ref_a)) d$papel[d$data == ref_a$data] <- "Mesmo trimestre do ano anterior"
   cores <- c("Série" = "#1f3f8f", "Último trimestre" = AZUL,
-             "Três trimestres antes" = LARANJA, "Mesmo trimestre do ano anterior" = VERDE)
+             "Trimestre anterior" = LARANJA, "Mesmo trimestre do ano anterior" = VERDE)
   sub <- sprintf(
     "%s: %s%%. Contra %s: %s p.p. (%s). Contra %s: %s p.p. (%s).",
     ult$rotulo, br(ult$valor),
