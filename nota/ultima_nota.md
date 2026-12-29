@@ -12,9 +12,9 @@
 
 ## Painel de sinais
 
-Variações em relação a três trimestres antes (períodos sem sobreposição) e ao mesmo período do ano anterior. Z: variação estatisticamente significativa a 95%; A: sem significância. Classificação oficial do IBGE.
+Variações em relação ao trimestre anterior (períodos sem sobreposição) e ao mesmo período do ano anterior. Z: variação estatisticamente significativa a 95%; A: sem significância. Classificação oficial do IBGE.
 
-| Indicador | Último | Contra 3 trimestres antes | Sinal | Contra 1 ano antes | Sinal |
+| Indicador | Último | Contra trimestre anterior | Sinal | Contra 1 ano antes | Sinal |
 |---|---:|---:|:---:|---:|:---:|
 | Taxa de desocupação | 5,0% | −0,3 p.p. | Z | −0,2 p.p. | A |
 | Nível da ocupação | 59,0% | +0,1 p.p. | A | 0,0 p.p. | A |
